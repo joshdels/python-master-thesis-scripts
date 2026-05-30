@@ -144,7 +144,7 @@ def fetch_openalex_papers(
 df = fetch_openalex_papers(
     query_text='("GIS" OR "geospatial") AND (Philippines OR mountain OR watershed OR "water resources")',
     start_year=2015,
-    output_csv="philippines_mountain_evaluation.csv",
+    output_csv="./results/philippines_mountain_evaluation.csv",
 )
 
 print(df[["No", "Title", "Year Published", "Total Citations"]].head(5))
